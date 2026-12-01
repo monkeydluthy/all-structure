@@ -1,1 +1,6 @@
-{}
+{
+  "/services/tile": {
+    "title": "PROBE TITLE tile test",
+    "description": "PROBE DESCRIPTION tile test"
+  }
+}
