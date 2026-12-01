@@ -65,6 +65,10 @@ const ServiceContent = ({ service }) => {
       label: 'Kitchen Remodeling',
     },
     service.slug === 'restoration' && {
+      to: '/services/water-damage-cleanup',
+      label: 'Water Damage Cleanup & Mitigation',
+    },
+    (service.slug === 'restoration' || service.slug === 'water-damage-cleanup') && {
       to: '/services/fire-damage-restoration',
       label: 'Fire and Smoke Damage Restoration',
     },
@@ -72,7 +76,7 @@ const ServiceContent = ({ service }) => {
       to: '/services/basement-finishing',
       label: 'Basement Finishing',
     },
-    service.slug === 'basement-finishing' && {
+    (service.slug === 'basement-finishing' || service.slug === 'water-damage-cleanup') && {
       to: '/services/restoration',
       label: 'Water Damage Restoration',
     },
@@ -148,11 +152,11 @@ const ServiceContent = ({ service }) => {
           <div className={`service-hero-content${service.heroImage ? '' : ' service-hero-content-text'}`}>
             <div className="service-hero-text">
               <h1>{service.heroHeading}</h1>
-              {(service.slug === 'restoration' || service.slug === 'bathroom-remodeling' || service.slug === 'kitchen-remodeling' || service.slug === 'fire-damage-restoration' || service.slug === 'basement-finishing') && <ContractorRegistration />}
+              {(service.slug === 'restoration' || service.slug === 'bathroom-remodeling' || service.slug === 'kitchen-remodeling' || service.slug === 'fire-damage-restoration' || service.slug === 'basement-finishing' || service.slug === 'water-damage-cleanup') && <ContractorRegistration />}
               <p className="service-hero-description">
                 {service.overview}
               </p>
-              {service.slug !== 'bathroom-remodeling' && service.slug !== 'kitchen-remodeling' && service.slug !== 'fire-damage-restoration' && service.slug !== 'basement-finishing' && (
+              {service.slug !== 'bathroom-remodeling' && service.slug !== 'kitchen-remodeling' && service.slug !== 'fire-damage-restoration' && service.slug !== 'basement-finishing' && service.slug !== 'water-damage-cleanup' && (
                 <p>
                   As licensed general contractors serving {service.serviceAreas[0]} and nearby Connecticut towns, we manage every stage—from planning and permits to the final walkthrough—so you can enjoy stress-free results. Whether you need {service.primaryKeyword.toLowerCase()} or want to explore related upgrades, our team delivers craftsmanship and real local references.
                 </p>

@@ -7,6 +7,7 @@ const Footer = () => {
 
   const services = [
     { name: 'Full Restoration', link: '/services/restoration' },
+    { name: 'Water Damage Cleanup', link: '/services/water-damage-cleanup' },
     { name: 'Fire and Smoke Damage Restoration', link: '/services/fire-damage-restoration' },
     { name: 'Remodeling', link: '/services/remodeling' },
     { name: 'Bathroom Remodeling', link: '/services/bathroom-remodeling' },

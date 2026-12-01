@@ -781,6 +781,99 @@ export const servicesList = [
     ctaLabel: 'Get a Free Estimate',
     ctaBlurb: 'Tell us about the basement and request an estimate.',
   },
+  {
+    key: 'water-damage-cleanup',
+    slug: 'water-damage-cleanup',
+    icon: '💧',
+    heroImage: '/images/water-damage-cleanup-hero.jpg',
+    heroAlt: 'Two workers repairing an opened section of floor at a building entry in Wallingford, CT, with new lumber, a saw, and tools on the floor',
+    heroHeading: 'Water Damage Cleanup & Mitigation in Meriden, CT',
+    listTitle: 'Water Damage Cleanup & Mitigation',
+    cardDescription:
+      'Drying, sanitizing, and repair after flooding in central Connecticut, with moisture meters and industrial drying equipment.',
+    overview:
+      'Steve Johnson handles water damage cleanup and mitigation for homeowners in central Connecticut. After flooding, All Structure Maintenance dries and sanitizes the affected areas and makes the repairs, so one contractor takes you from cleanup to the finished repair.',
+    services: [
+      {
+        title: 'Water Damage Cleanup',
+        description: 'Drying and sanitizing the areas affected by flooding.',
+      },
+      {
+        title: 'Moisture Mapping',
+        description: 'Moisture mapping with moisture meters, followed by a drying plan.',
+      },
+      {
+        title: 'Industrial Drying Equipment',
+        description: 'Industrial drying equipment is set up on the job.',
+      },
+      {
+        title: 'Water Damage Repair',
+        description: 'Structural repairs and finishes once the area is dry.',
+      },
+    ],
+    process: [
+      { text: 'Call and Assessment', icon: '📞' },
+      { text: 'Moisture Mapping and Drying Plan', icon: '🗺️' },
+      { text: 'Mitigation and Cleanup', icon: '🧹' },
+      { text: 'Repairs and Finishes', icon: '🏡' },
+    ],
+    benefits: [
+      'Water damage cleanup and mitigation in central Connecticut',
+      'Moisture meters and industrial drying equipment',
+      'One contractor for the drying, sanitizing, and repair',
+      'Clean, safe job sites with full sanitization',
+    ],
+    serviceAreas: ['Meriden, CT', 'Wallingford, CT', 'Cheshire, CT', 'Southington, CT', 'Wolcott, CT', 'Middletown, CT'],
+    galleryHeading: 'Water Damage Repair Photos, Wallingford, CT',
+    gallery: [
+      {
+        src: '/images/water-damage-cleanup-1.jpg',
+        alt: 'Dark stained carpet at a building entry beside a metal threshold in Wallingford, CT',
+      },
+      {
+        src: '/images/water-damage-cleanup-2.jpg',
+        alt: 'Opened section of subfloor with splintered, deteriorated plywood and a hammer, with the carpet pad pulled back, in Wallingford, CT',
+      },
+      {
+        src: '/images/water-damage-cleanup-3.jpg',
+        alt: 'Opening in the subfloor covered with a new plywood patch beside pulled-back carpet pad in Wallingford, CT',
+      },
+    ],
+    faq: [
+      {
+        question: 'What happens first?',
+        answer:
+          'Call 203.233.3862 and tell us about the water damage. We look at the damage, map the moisture, and set a drying plan.',
+      },
+      {
+        question: 'Can the same company handle the cleanup and the repairs?',
+        answer:
+          'Yes. The same contractor handles the water damage cleanup and the repairs after the drying, with no handoff between companies.',
+      },
+      {
+        question: 'Which towns do you serve?',
+        answer:
+          'We serve Meriden, Wallingford, Cheshire, Southington, Wolcott, and Middletown.',
+      },
+      {
+        question: 'How do I get started?',
+        answer:
+          'Call 203.233.3862, send a text, or use the estimate form on this page and tell us about the water damage.',
+      },
+    ],
+    metaTitle: 'Water Damage Cleanup Meriden CT | All Structure Maintenance',
+    metaDescription:
+      'Water damage cleanup and mitigation in Meriden, CT: drying, sanitizing, and repair after flooding, with industrial drying equipment. Call 203-233-3862.',
+    keywords: [
+      'water damage cleanup',
+      'water damage cleanup Meriden CT',
+      'water mitigation',
+      'water damage repair',
+    ],
+    primaryKeyword: 'water damage cleanup',
+    ctaLabel: 'Get a Free Estimate',
+    ctaBlurb: 'Tell us about the water damage and request an estimate.',
+  },
 ];
 
 export const servicesByKey = servicesList.reduce((acc, service) => {
