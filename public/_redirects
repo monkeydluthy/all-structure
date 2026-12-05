@@ -9,4 +9,7 @@ https://all-structure-maintenance.netlify.app/*  https://allstructuremaintenance
 https://www.allstructuremaintenance.com/*  https://allstructuremaintenance.com/:splat  301!
 
 /sitemap  /sitemap.xml  200
-/*  /index.html  200
+# Every public page is built as its own file (scripts/prerender.mjs) and a file is served
+# before this rule. What is left (/admin, an unknown address) gets the empty shell, which
+# the app then draws into; it must not be handed the home page's markup.
+/*  /shell.html  200
