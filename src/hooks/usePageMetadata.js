@@ -4,6 +4,11 @@ import { titleOverride } from '../lib/titleOverrides';
 
 const SITE_URL = 'https://allstructuremaintenance.com';
 
+// Build-time rendering (scripts/prerender.mjs) has no document, so effects never run there.
+// While a page is rendered in Node, the hook writes what it was given here instead, and the
+// script puts the same tags in the page's own HTML file. Null in the browser.
+export const metadataSink = { current: null };
+
 const upsertMetaTag = (selector, attributes = {}) => {
   let tag = document.head.querySelector(selector);
   if (!tag) {
@@ -43,6 +48,12 @@ export const usePageMetadata = ({
   const override = !robots && canonicalPath ? titleOverride(canonicalPath, overrides) : null;
   const title = override?.title ?? ownTitle;
   const description = override?.description ?? ownDescription;
+
+  if (metadataSink.current) {
+    metadataSink.current.push({
+      title, description, keywords, canonicalPath, structuredData, openGraph, twitter, robots,
+    });
+  }
 
   useEffect(() => {
     if (title) {
